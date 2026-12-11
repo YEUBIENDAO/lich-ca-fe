@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --paper-base: #f4ebd9;
+    --paper-aged: #eadcc4;
+    --paper-dark: #dccab0;
+    --ink-primary: #261b14;
+    --ink-secondary: #5c4738;
+    --ink-muted: #7c6655;
+    --brass-light: #d7b174;
+    --brass-dark: #8e6732;
+    --seal-red: #9b2c2c;
+    --wood-bg: #1e1510;
+    --wood-panel: #281c15;
+  }
+
+  html {
+    font-family: 'Lora', Georgia, serif;
+    background-color: var(--wood-bg);
+    color: var(--ink-primary);
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--wood-bg);
+    background-image:
+      radial-gradient(circle at 50% 18%, rgba(164, 118, 63, 0.14) 0%, transparent 55%),
+      repeating-linear-gradient(
+        90deg,
+        rgba(255, 240, 215, 0.015) 0px,
+        rgba(255, 240, 215, 0.015) 1px,
+        transparent 1px,
+        transparent 18px
+      );
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-prose {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.font-archive {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Warm Do paper texture */
+.do-paper {
+  background-color: var(--paper-base);
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(255, 252, 245, 0.65) 0%, transparent 60%),
+    radial-gradient(ellipse at 85% 90%, rgba(192, 162, 118, 0.18) 0%, transparent 55%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(92, 71, 56, 0.018) 0px,
+      rgba(92, 71, 56, 0.018) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+}
+
+.do-paper-back {
+  background-color: #f1e6d2;
+  background-image:
+    radial-gradient(ellipse at 80% 15%, rgba(255, 250, 240, 0.6) 0%, transparent 55%),
+    radial-gradient(ellipse at 15% 85%, rgba(176, 142, 96, 0.16) 0%, transparent 55%);
+}
+
+/* Metallic brass header bar */
+.brass-bar {
+  background: linear-gradient(
+    180deg,
+    #d4ae6f 0%,
+    #b68948 36%,
+    #88602c 74%,
+    #a87c3e 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 246, 224, 0.55),
+    inset 0 -1px 1px rgba(45, 28, 12, 0.5),
+    0 3px 8px rgba(15, 9, 5, 0.4);
+}
+
+/* Perforated tear edge */
+.perforation-line {
+  background-image: radial-gradient(circle at 6px 50%, rgba(42, 29, 20, 0.55) 2px, transparent 2.5px);
+  background-size: 12px 10px;
+  background-repeat: repeat-x;
+}
+
+/* Crimson ink seal stamp */
+.crimson-seal {
+  border: 2px solid #9b2c2c;
+  color: #9b2c2c;
+  box-shadow: inset 0 0 0 1px rgba(155, 44, 44, 0.35);
+  transform: rotate(-4deg);
+}
+
+/* Stacked paper layers beneath active sheet */
+.paper-stack-shadow {
+  box-shadow:
+    0 2px 0 #dfd0b6,
+    0 5px 0 #2a1d14,
+    0 6px 0 #d4c2a4,
+    0 9px 0 #241810,
+    0 10px 0 #c6b191,
+    0 22px 45px rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

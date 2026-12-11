@@ -1,0 +1,6 @@
+{
+  "name": "Ký Ức Phố Xưa & Vị Đắng Cà Phê",
+  "description": "Ấn phẩm lịch xé tuần hoài cổ lưu giữ chuyện cổ vật, hương vị cà phê phin và lời mời tri ân tại Đà Nẵng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
